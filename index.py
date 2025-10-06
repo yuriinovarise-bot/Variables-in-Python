@@ -1,7 +1,3 @@
-#test = 'abc'
+value1="abc"
 
-"""
-test1 = 'abc'
-test2 = '123'
-test3 = 123
-"""
+value2=12
